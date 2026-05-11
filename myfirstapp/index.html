@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Notes App</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>📝 Notes App</h1>
+<input 
+  type="text" 
+  id="searchInput" 
+  placeholder="Search notes..."
+  onkeyup="searchNotes()"
+>
+    <input
+      type="text"
+      id="noteInput"
+      placeholder="Write your note..."
+      onkeypress="handleKey(event)"
+    >
+
+    <button class="add-btn" onclick="addNote()">
+      Add Note
+    </button>
+
+    <ul id="notesList"></ul>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
